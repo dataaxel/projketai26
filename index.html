@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projektlänkar – AI-kursen</title>
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --card: #ffffff;
+      --text: #172033;
+      --muted: #5c667a;
+      --border: #d7dde7;
+      --accent: #1f4e79;
+      --accent-dark: #173a5a;
+      --link-bg: #eef4fa;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    header {
+      background: linear-gradient(135deg, #173a5a, #1f4e79);
+      color: #fff;
+      padding: 42px 20px;
+      border-bottom: 1px solid #102a42;
+    }
+
+    .header-inner, main {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.8rem, 3vw, 2.7rem);
+      letter-spacing: -0.02em;
+      font-weight: 700;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: #dbe7f3;
+      font-size: 1.05rem;
+    }
+
+    main {
+      padding: 28px 20px 48px;
+    }
+
+    .intro {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 22px;
+      box-shadow: 0 8px 24px rgba(23, 32, 51, 0.06);
+    }
+
+    .intro p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(23, 32, 51, 0.06);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 850px;
+    }
+
+    caption {
+      text-align: left;
+      padding: 18px 20px;
+      font-weight: 700;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      background: #fbfcfe;
+    }
+
+    th, td {
+      padding: 15px 18px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: #f0f3f7;
+      color: #233047;
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    tbody tr:hover {
+      background: #fafcff;
+    }
+
+    .number {
+      width: 58px;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .name {
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .project {
+      color: #25314a;
+      font-weight: 600;
+    }
+
+    .link-cell {
+      min-width: 360px;
+    }
+
+    .button-link {
+      display: inline-block;
+      margin-bottom: 8px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .button-link:hover,
+    .button-link:focus {
+      background: var(--accent-dark);
+      text-decoration: underline;
+    }
+
+    .plain-link {
+      display: block;
+      max-width: 560px;
+      padding: 9px 10px;
+      border: 1px solid #c8d6e6;
+      border-radius: 8px;
+      background: var(--link-bg);
+      color: #0f3554;
+      font-family: Consolas, Monaco, 'Courier New', monospace;
+      font-size: 0.88rem;
+      overflow-wrap: anywhere;
+      user-select: all;
+    }
+
+    footer {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px 32px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 700px) {
+      header { padding: 32px 16px; }
+      main { padding: 20px 14px 36px; }
+      .intro { padding: 16px; }
+      th, td { padding: 12px 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>Projektlänkar – AI-kursen</h1>
+      <p class="subtitle">Inlämnade projektsajter per 260511</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro" aria-label="Information">
+      <p>Sammanställning av inlämnade projektsajter. Klicka på knappen för att öppna projektet i en ny flik, eller markera länken i klartext för att kopiera den.</p>
+    </section>
+
+    <section class="table-wrap" aria-label="Tabell med projektlänkar">
+      <table>
+        <caption>Översikt över projekt och länkar</caption>
+        <thead>
+          <tr>
+            <th class="number">#</th>
+            <th>Namn</th>
+            <th>Projekt</th>
+            <th>Länk</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="number">1</td>
+            <td class="name">Vilma Sjöström</td>
+            <td class="project">Thea Study</td>
+            <td class="link-cell"><a class="button-link" href="https://tindra55.github.io/theastudy/" target="_blank" rel="noopener noreferrer">Öppna projekt</a><span class="plain-link">https://tindra55.github.io/theastudy/</span></td>
+          </tr>
+          <tr>
+            <td class="number">2</td>
+            <td class="name">Elliot Pernstål</td>
+            <td class="project">NoteGPT</td>
+            <td class="link-cell"><a class="button-link" href="https://barracuda201.github.io/ai_verktyg/" target="_blank" rel="noopener noreferrer">Öppna projekt</a><span class="plain-link">https://barracuda201.github.io/ai_verktyg/</span></td>
+          </tr>
+          <tr>
+            <td class="number">3</td>
+            <td class="name">Måns Ahlberg</td>
+            <td class="project">Adobe Firefly</td>
+            <td class="link-cell"><a class="button-link" href="https://linusfilipson.github.io/projektaiverktyg/" target="_blank" rel="noopener noreferrer">Öppna projekt</a><span class="plain-link">https://linusfilipson.github.io/projektaiverktyg/</span></td>
+          </tr>
+          <tr>
+            <td class="number">4</td>
+            <td class="name">Simon Hempel</td>
+            <td class="project">QuizWhiz</td>
+            <td class="link-cell"><a class="button-link" href="https://stigamortis.github.io/verktygsanalys/" target="_blank" rel="noopener noreferrer">Öppna projekt</a><span class="plain-link">https://stigamortis.github.io/verktygsanalys/</span></td>
+          </tr>
+          <tr>
+            <td class="number">5</td>
+            <td class="name">Vincent Sjöberg</td>
+            <td class="project">Arting AI - Transkribering YpuTube</td>
+            <td class="link-cell"><a class="button-link" href="https://vincent1234567-maker.github.io/Youtube/" target="_blank" rel="noopener noreferrer">Öppna projekt</a><span class="plain-link">https://vincent1234567-maker.github.io/Youtube/</span></td>
+          </tr>
+          <tr>
+            <td class="number">6</td>
+            <td class="name">Lu Yang</td>
+            <td class="project">Wonderplan</td>
+            <td class="link-cell"><a class="button-link" href="https://janedoe18032000.github.io/aiverktyg/" target="_blank" rel="noopener noreferrer">Öppna projekt</a><span class="plain-link">https://janedoe18032000.github.io/aiverktyg/</span></td>
+          </tr>
+          <tr>
+            <td class="number">7</td>
+            <td class="name">Hugo Grönqvist</td>
+            <td class="project">Claude - code?</td>
+            <td class="link-cell"><a class="button-link" href="https://hugogronq.github.io/claude-rapport/" target="_blank" rel="noopener noreferrer">Öppna projekt</a><span class="plain-link">https://hugogronq.github.io/claude-rapport/</span></td>
+          </tr>
+          <tr>
+            <td class="number">8</td>
+            <td class="name">Linus Hallberg</td>
+            <td class="project">Clico AI</td>
+            <td class="link-cell"><a class="button-link" href="https://apelsingpt.github.io/aiverktyg/" target="_blank" rel="noopener noreferrer">Öppna projekt</a><span class="plain-link">https://apelsingpt.github.io/aiverktyg/</span></td>
+          </tr>
+          <tr>
+            <td class="number">9</td>
+            <td class="name">Elias Weijdin</td>
+            <td class="project">Turbo AI</td>
+            <td class="link-cell"><a class="button-link" href="https://aikurselias.github.io/Projekt-AI-Verktyg---There-is-an-AI-for-that-/#analys" target="_blank" rel="noopener noreferrer">Öppna projekt</a><span class="plain-link">https://aikurselias.github.io/Projekt-AI-Verktyg---There-is-an-AI-for-that-/#analys</span></td>
+          </tr>
+          <tr>
+            <td class="number">10</td>
+            <td class="name">Arvid Ahlinder</td>
+            <td class="project">LearnClash</td>
+            <td class="link-cell"><a class="button-link" href="https://arreaikurs.github.io/AI-Projekt---Redovisning/" target="_blank" rel="noopener noreferrer">Öppna projekt</a><span class="plain-link">https://arreaikurs.github.io/AI-Projekt---Redovisning/</span></td>
+          </tr>
+          <tr>
+            <td class="number">11</td>
+            <td class="name">Ivar Ekholm</td>
+            <td class="project">Notebook LM</td>
+            <td class="link-cell"><a class="button-link" href="https://drmike1995.github.io/notebookLM/" target="_blank" rel="noopener noreferrer">Öppna projekt</a><span class="plain-link">https://drmike1995.github.io/notebookLM/</span></td>
+          </tr>
+          <tr>
+            <td class="number">12</td>
+            <td class="name">Laban Broman</td>
+            <td class="project">Analys av Canva</td>
+            <td class="link-cell"><a class="button-link" href="https://dataaxel.github.io/blomlaban/" target="_blank" rel="noopener noreferrer">Öppna projekt</a><span class="plain-link">https://dataaxel.github.io/blomlaban/</span></td>
+          </tr>
+          <tr>
+            <td class="number">13</td>
+            <td class="name">Didrik Nurman</td>
+            <td class="project">Test av Lovable</td>
+            <td class="link-cell"><a class="button-link" href="https://talent-marketplace-co.lovable.app/" target="_blank" rel="noopener noreferrer">Öppna projekt</a><span class="plain-link">https://talent-marketplace-co.lovable.app/</span></td>
+          </tr>
+          <tr>
+            <td class="number">14</td>
+            <td class="name">Tilde Gavik</td>
+            <td class="project">Dropmagic</td>
+            <td class="link-cell"><a class="button-link" href="https://tilai123.github.io/webbsida2/" target="_blank" rel="noopener noreferrer">Öppna projekt</a><span class="plain-link">https://tilai123.github.io/webbsida2/</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Skapad som en enkel HTML-sida för översikt och åtkomst till projektlänkar.</p>
+  </footer>
+</body>
+</html>
